@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Rahul
 
-<!--
-**rahul-godhani/rahul-godhani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Cloud Engineer with experience owning and operating hybrid infrastructure
+across on-premise, AWS, and Microsoft Azure environments.
 
-Here are some ideas to get you started:
+### Focus areas
+- Hybrid cloud infrastructure (AWS & Azure)
+- Infrastructure reliability & production operations
+- Monitoring, backup & disaster recovery
+- Infrastructure as Code (Terraform, CloudFormation)
+- Supporting application releases & incident handling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About this GitHub
+This GitHub profile contains a small number of infrastructure-focused repositories
+that demonstrate practical cloud design, operational thinking, and reliability
+practices.
